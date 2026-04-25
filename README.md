@@ -65,10 +65,5 @@ cd ..
 npm run dev
 ```
 
-Run the Demo Simulation (Optional):
-```powershell
-python run_app.py
-```
-
 ## 📄 License
 This project is for demonstration purposes for the AutoGen and Gemini integration.
